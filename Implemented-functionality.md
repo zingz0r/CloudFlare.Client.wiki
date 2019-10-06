@@ -54,3 +54,10 @@
 ### Account Subscriptions
 
 -   [x] List Account Subscriptions
+-   [ ] Create Subscription
+-   [ ] Update Subscription
+-   [ ] Delete Subscription
+
+### Custom Hostname for a Zone
+-   [x] List Custom Hostnames
+-   [x] List Custom Hostnames
