@@ -60,4 +60,7 @@
 
 ### Custom Hostname for a Zone
 -   [x] List Custom Hostnames
--   [x] List Custom Hostnames
+-   [x] Custom Hostname Details
+-   [x] Create Custom Hostnames
+-   [x] Edit Custom Hostnames
+-   [x] Delete Custom Hostnames
