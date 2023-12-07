@@ -29,7 +29,7 @@
 -   [x] List Roles
 -   [x] Role Details
 
-### Account Turnstile Widgets
+### Turnstile Widgets for Account
 -   [x] List Turnstile Widgets
 -   [x] Create Turnstile Widget
 -   [x] Turnstile Widget Details
@@ -72,3 +72,10 @@
 -   [x] Create Custom Hostnames
 -   [x] Edit Custom Hostnames
 -   [x] Delete Custom Hostnames
+
+### Worker Routes for a Zone
+-   [x] List Worker Routes 
+-   [x] Worker Routes Details
+-   [x] Create Worker Routes
+-   [x] Edit Worker Routes
+-   [x] Delete Worker Routes
