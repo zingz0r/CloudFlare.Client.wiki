@@ -29,6 +29,14 @@
 -   [x] List Roles
 -   [x] Role Details
 
+### Account Turnstile Widgets
+-   [x] List Turnstile Widgets
+-   [x] Create Turnstile Widget
+-   [x] Turnstile Widget Details
+-   [x] Edit Turnstile Widget
+-   [x] Delete Turnstile Widget
+-   [x] Rotate Turnstile Widget secret
+
 ### Zone
 
 -   [x] List Zones
